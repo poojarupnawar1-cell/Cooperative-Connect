@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  }
+}
+
+.gradient-hero {
+  background: radial-gradient(circle at 80% 20%, rgba(16, 185, 129, 0.16), transparent 45%),
+              radial-gradient(circle at 15% 80%, rgba(5, 150, 105, 0.12), transparent 40%),
+              linear-gradient(135deg, #0b1120 0%, #0f172a 55%, #064e3b 100%);
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+}
